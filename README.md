@@ -30,7 +30,7 @@
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 About Gweh
 
 ```javascript
 const developer = {
